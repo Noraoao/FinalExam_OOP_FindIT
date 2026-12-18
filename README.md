@@ -8,7 +8,7 @@
 ## Project Overview
 FindIT is a Java client-server desktop application for reporting and finding lost items on campus. Users register and log in through a Swing GUI, post LOST or FOUND reports, and browse or search a shared feed. The client communicates with a multithreaded TCP server using a simple line-based text protocol, and the server stores all accounts and reports in a SQLite database. The project applies object-oriented design, socket programming, multithreading, and database connectivity in one working application.
 
-##Project Features
+## Project Features
 |Feature |	Description|
 |Accounts|	Register, log in, and log out with server-side validation|
 |Report Lost	|Post a lost item (name, description, category, location, date)|
@@ -20,7 +20,7 @@ FindIT is a Java client-server desktop application for reporting and finding los
 |Secure passwords	|PBKDF2 (HmacSHA256) with a per-user salt; never sent back to the client|
 |Failure awareness|	Client is told when the server goes down; server cleans up when a client disconnects|
 
-##How To Run 
+## How To Run 
 Requires `java -c version`
 1. Build
 ``` $sources = Get-ChildItem -Path 'src' -Filter '*.java' -Recurse | Select-Object -ExpandProperty FullName
