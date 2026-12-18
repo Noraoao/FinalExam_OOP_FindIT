@@ -10,6 +10,7 @@ FindIT is a Java client-server desktop application for reporting and finding los
 
 ## Project Features
 |Feature |	Description|
+| --- | --- |
 |Accounts|	Register, log in, and log out with server-side validation|
 |Report Lost	|Post a lost item (name, description, category, location, date)|
 |Report Found	|Post a found item with the same details|
