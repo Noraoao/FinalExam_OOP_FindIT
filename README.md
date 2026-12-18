@@ -34,14 +34,15 @@ java -cp 'out;lib/*' com.findit.server.ServerMain
 ```
 java -cp out com.findit.client.ClientMain
 ```
+
 ## How to Use
-Click Register, create an account, then log in.
-Click + Report Lost or + Report Found, fill in the form, and submit.
-Category options: Electronics, ID / Cards, Keys, Bags / Wallets, Books / Stationery, Clothing, Accessories, Other (you can also type your own).
-Date format: YYYY-MM-DD, for example 2026-12-14.
-Browse with All Items / Lost Items / Found Items.
-Type a keyword in Search Items and click Search.
-Click Refresh to load the newest reports, and Logout when done.
+1. Click Register, create an account, then log in.
+2. Click + Report Lost or + Report Found, fill in the form, and submit.
+3. Category options: Electronics, ID / Cards, Keys, Bags / Wallets, Books / Stationery, Clothing, Accessories, Other (you can also type your own).
+4. Date format: YYYY-MM-DD, for example 2026-12-14.
+5. Browse with All Items / Lost Items / Found Items.
+6. Type a keyword in Search Items and click Search.
+7. Click Refresh to load the newest reports, and Logout when done.
 
 ## Project Structure 
 ```
