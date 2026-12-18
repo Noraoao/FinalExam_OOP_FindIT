@@ -22,7 +22,7 @@ FindIT is a Java client-server desktop application for reporting and finding los
 |Failure awareness|	Client is told when the server goes down; server cleans up when a client disconnects|
 
 ## How To Run 
-Requires `java -c version`
+Requires Java 17+, verify version before continuing.
 1. Build
 ``` $sources = Get-ChildItem -Path 'src' -Filter '*.java' -Recurse | Select-Object -ExpandProperty FullName
 javac -encoding UTF-8 -cp 'lib/*' -d out $sources
